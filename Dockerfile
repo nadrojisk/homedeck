@@ -1,7 +1,7 @@
 # Two images from one file: `web` (nginx serving the page, proxying /api/) and `collector` (the read-only backend).
 # Built by the homelab's deploy straight from this repo at a pinned commit (homelab: homedeck/docker-compose.yml).
 
-FROM nginx:1.31-alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2 AS web
+FROM nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae AS web
 COPY web/nginx.conf /etc/nginx/conf.d/default.conf
 COPY web/homedeck.html /usr/share/nginx/html/index.html
 
